@@ -1,0 +1,52 @@
+{
+  "2208.12434v1": {
+    "title": "Convex Hulls of Dragon Curves",
+    "authors": [
+      "Fan Wen"
+    ],
+    "summary": "Dragon curves, are a family of self-similar sets in the plane. We prove that\nevery dragon curve has a polygonal convex hull. Moreover, the vertices of the\nconvex hull of the Dragon curves are given in some case.",
+    "pdf_url": "http://arxiv.org/pdf/2208.12434v1",
+    "published": "2022-08-26"
+  },
+  "1005.5028v1": {
+    "title": "Little Dragon Two: An efficient Multivariate Public Key Cryptosystem",
+    "authors": [
+      "Rajesh P Singh",
+      "Anupam Saikia",
+      "B. K. Sarma"
+    ],
+    "summary": "In 1998 [8], Patarin proposed an efficient cryptosystem called Little Dragon\nwhich was a variant a variant of Matsumoto Imai cryptosystem C*. However\nPatarin latter found that Little Dragon cryptosystem is not secure [8], [3]. In\nthis paper we propose a cryptosystem Little Dragon Two which is as efficient as\nLittle Dragon cryptosystem but secure against all the known attacks. Like\nLittle Dragon cryptosystem the public key of Little Dragon Two is mixed type\nthat is quadratic in plaintext and cipher text variables. So the public key\nsize of Little Dragon Two is equal to Little Dragon Cryptosystem. Our public\nkey algorithm is bijective and can be used for both encryption and signatures.",
+    "pdf_url": "http://arxiv.org/pdf/1005.5028v1",
+    "published": "2010-05-27"
+  },
+  "1602.08488v1": {
+    "title": "Dragons and Kasha",
+    "authors": [
+      "Tanya Khovanova"
+    ],
+    "summary": "Kasha-eating dragons introduce advanced mathematics. The goal of this paper\nis twofold: to entertain people who know advanced mathematics and inspire\npeople who don't.",
+    "pdf_url": "http://arxiv.org/pdf/1602.08488v1",
+    "published": "2016-02-26"
+  },
+  "2401.07002v3": {
+    "title": "Non-self-intersective dragon curves",
+    "authors": [
+      "Shigeki Akiyama",
+      "Yuichi Kamiya",
+      "Fan Wen"
+    ],
+    "summary": "Let us fold a strip of paper many times in the same direction, and then\nunfold it to form a fixed angle $\\theta$ at all creases. The resulting shape is\ncalled the Dragon curve with the unfolding angle $\\theta$. When\n$0\\le\\theta<90^{\\circ}$, the corresponding Dragon curve has a\nself-intersection. When $\\theta=180^{\\circ}$, the corresponding Dragon curve is\na straight line, which has no self-intersection. In this paper, we will show\nthat any Dragon curve whose unfolding angle is greater than $99.3438^{\\circ}$\nand less than $180^{\\circ}$ has no self-intersection.",
+    "pdf_url": "http://arxiv.org/pdf/2401.07002v3",
+    "published": "2024-01-13"
+  },
+  "2112.12969v2": {
+    "title": "Envy-free division in the presence of a dragon",
+    "authors": [
+      "Gaiane Panina",
+      "Rade \u017divaljevi\u0107"
+    ],
+    "summary": "We prove several results addressing the envy-free division problem in the\npresence of an unpredictable (secretive) player, called the \"dragon\". There are\ntwo basic scenarios.\n  1. There are $r-1$ players and a dragon. Once the \"cake\" is divided into $r$\nparts, the dragon makes his choice and grabs one of the pieces. After that the\nplayers want to divide the remaining pieces in an envy-free fashion.\n  2. There are $r+1$ players who divide the cake into $r$ pieces. A ferocious\ndragon comes and swallows one of the players. The players want to cut the cake\nin advance in such a way that no matter who is the unlucky player swallowed by\nthe dragon, the remaining players can share the tiles in an envy-free manner.\n  In both settings the players are allowed to choose degenerate pieces of the\ncake. Moreover, they construct in advance both a cut of the cake and a\n\"decision tree\", allowing them to minimize the uncertainty of what pieces can\nbe given to each of the players.",
+    "pdf_url": "http://arxiv.org/pdf/2112.12969v2",
+    "published": "2021-12-24"
+  }
+}
